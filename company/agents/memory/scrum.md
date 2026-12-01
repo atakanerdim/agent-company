@@ -30,3 +30,5 @@
 - [2026-11-17] 2026-11-17 generated weekly blocker report for sprint week 14.
 
 - [2026-11-24] 2026-11-24 generated weekly blocker report for sprint week 15.
+
+- [2026-12-01] 2026-12-01 generated weekly blocker report for sprint week 16.
