@@ -1,0 +1,68 @@
+name: watchdog
+# A shift can finish green and still deliver nothing (a pull request that could not be
+# opened, a quota that ran out, a price feed that came back empty). GitHub only writes
+# when a run fails, so that kind of stop is silent. This job looks at the result
+# instead of the run: if no agent work has reached main for LIMIT_DAYS days, it opens
+# an issue; when agent work arrives again, it closes it.
+# An agent commit is defined as on the public changelog (site/build.py): a subject that
+# starts with "<roster id>: " or one of EXTRA_PREFIXES. The rule is repeated here, not
+# imported, so the watchdog does not depend on files the agents may edit.
+on:
+  schedule:
+    - cron: "17 20 * * *"
+  workflow_dispatch:
+    inputs:
+      limit_days:
+        description: "Days without agent work before an issue is opened (0 forces one, to test)"
+        default: "3"
+permissions:
+  contents: read
+  issues: write
+concurrency:
+  group: watchdog
+  cancel-in-progress: false
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    env:
+      LIMIT_DAYS: ${{ inputs.limit_days || '3' }}
+      EXTRA_PREFIXES: "predictions"
+      TITLE: "Watchdog: no agent work has reached main"
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 300
+      - id: age
+        name: days since the last agent commit
+        shell: python
+        run: |
+          import datetime as dt, json, os, subprocess
+          ids = [r["id"] for r in json.load(open("company/roster.json", encoding="utf-8"))]
+          prefixes = tuple(f"{p}: " for p in ids + os.environ["EXTRA_PREFIXES"].split())
+          today = dt.date.fromisoformat(os.environ.get("WATCHDOG_TODAY") or dt.date.today().isoformat())
+          log = subprocess.run(
+              ["git", "log", "--format=%cs%x09%s", "--before", (today + dt.timedelta(days=1)).isoformat()],
+              capture_output=True, text=True, check=True).stdout.splitlines()
+          last = next((dt.date.fromisoformat(l[:10]) for l in log if l[11:].startswith(prefixes)), None)
+          since = last or dt.date.fromisoformat(log[-1][:10])
+          age = (today - since).days
+          stale = age >= int(os.environ["LIMIT_DAYS"])
+          print(f"last agent commit: {last} | days: {age} | stale: {stale}")
+          with open(os.environ.get("GITHUB_OUTPUT", os.devnull), "a") as out:
+              out.write(f"since={since}\nage={age}\nstale={str(stale).lower()}\n")
+      - name: open an issue
+        if: steps.age.outputs.stale == 'true'
+        run: |
+          open=$(gh issue list --state open --search "\"$TITLE\" in:title" --json number --jq 'length')
+          if [ "$open" = "0" ]; then
+            gh issue create --title "$TITLE" --body "The last agent commit on main is from ${{ steps.age.outputs.since }}, ${{ steps.age.outputs.age }} days ago. Shifts may be finishing green without delivering anything. Check the latest shift run logs for a pull request that was not opened, an exhausted quota or an empty data feed. This issue closes by itself when agent work reaches main again."
+          else
+            echo "an open watchdog issue already exists"
+          fi
+      - name: close the issue
+        if: steps.age.outputs.stale == 'false'
+        run: |
+          for n in $(gh issue list --state open --search "\"$TITLE\" in:title" --json number --jq '.[].number'); do
+            gh issue close "$n" --comment "Agent work reached main again on ${{ steps.age.outputs.since }}."
+          done
