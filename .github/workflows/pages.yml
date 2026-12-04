@@ -11,11 +11,12 @@ concurrency:
   group: pages
   cancel-in-progress: true
 jobs:
-  publish:
+  # Build and deploy are two jobs (GitHub's own Pages template). When they shared one
+  # job, deploy-pages sometimes asked for the artifact a second after the upload and
+  # was told "0 artifacts" - the API had not caught up yet. The job boundary gives it
+  # time; the retry below covers the rare case where it still has not.
+  build:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -28,5 +29,19 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url || steps.deploy_retry.outputs.page_url }}
+    steps:
       - id: deploy
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+      - name: wait before retry
+        if: steps.deploy.outcome == 'failure'
+        run: sleep 30
+      - id: deploy_retry
+        if: steps.deploy.outcome == 'failure'
         uses: actions/deploy-pages@v4
