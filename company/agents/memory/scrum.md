@@ -32,3 +32,5 @@
 - [2026-11-24] 2026-11-24 generated weekly blocker report for sprint week 15.
 
 - [2026-12-01] 2026-12-01 generated weekly blocker report for sprint week 16.
+
+- [2026-12-08] 2026-12-08 generated weekly blocker report for sprint week 17; coffee machine verification completed by Marco Ruiz.
