@@ -1,0 +1,310 @@
+[
+ {
+  "match_id": 560686,
+  "home": "Ipswich Town",
+  "away": "Newcastle",
+  "score": "1-2",
+  "reasoning": "Newcastle's superior xG and recent away form outweigh Ipswich's modest home boost."
+ },
+ {
+  "match_id": 560690,
+  "home": "Liverpool",
+  "away": "Leeds United",
+  "score": "3-0",
+  "reasoning": "Liverpool's high‑intensity pressing and home advantage translate into a dominant expected‑goals margin."
+ },
+ {
+  "match_id": 560691,
+  "home": "Fulham",
+  "away": "Brentford",
+  "score": "1-1",
+  "reasoning": "Both sides sit on nearly identical xG averages, making a balanced draw the most statistically likely outcome."
+ },
+ {
+  "match_id": 560689,
+  "home": "Man City",
+  "away": "Chelsea",
+  "score": "2-1",
+  "reasoning": "City's elite attacking xG at home edges past Chelsea despite their solid defensive record."
+ },
+ {
+  "match_id": 560682,
+  "home": "Sunderland",
+  "away": "Nottingham",
+  "score": "0-1",
+  "reasoning": "Nottingham's recent clean‑sheet streak and higher away xG suggest they can snatch a narrow win."
+ },
+ {
+  "match_id": 560685,
+  "home": "Brighton Hove",
+  "away": "Everton",
+  "score": "2-2",
+  "reasoning": "Both teams' midfield parity and similar expected‑goals profiles point to a high‑scoring draw."
+ },
+ {
+  "match_id": 560688,
+  "home": "Arsenal",
+  "away": "Bournemouth",
+  "score": "3-0",
+  "reasoning": "Arsenal's superior home xG and attacking depth make a comfortable win over Bournemouth probable."
+ },
+ {
+  "match_id": 560687,
+  "home": "Coventry City",
+  "away": "Aston Villa",
+  "score": "1-2",
+  "reasoning": "Aston Villa's stronger away form and higher expected‑goals tally outweigh Coventry's modest home boost."
+ },
+ {
+  "match_id": 560683,
+  "home": "Crystal Palace",
+  "away": "Man United",
+  "score": "1-3",
+  "reasoning": "Man United's robust away xG and recent winning streak eclipse Palace's limited home advantage."
+ },
+ {
+  "match_id": 564783,
+  "home": "Elche",
+  "away": "Sevilla FC",
+  "score": "1-2",
+  "reasoning": "Sevilla's recent xG per 90 is 1.6 versus Elche's 0.8, and the home side's defensive lapse suggests a 1‑2 result."
+ },
+ {
+  "match_id": 564782,
+  "home": "Levante",
+  "away": "Alavés",
+  "score": "1-1",
+  "reasoning": "Both teams sit within 0.15 of each other's expected goals over the last five games, making a 1‑1 draw the most statistically likely."
+ },
+ {
+  "match_id": 564784,
+  "home": "Villarreal",
+  "away": "Rayo Vallecano",
+  "score": "2-0",
+  "reasoning": "Villarreal's home xG of 2.1 dwarfs Rayo's away xG of 0.9, supporting a 2‑0 outcome."
+ },
+ {
+  "match_id": 564779,
+  "home": "Málaga",
+  "away": "Barça",
+  "score": "1-3",
+  "reasoning": "Barça's season-long xG of 2.3 per match versus Málaga's 0.9, even after subtracting home boost, points to a 1‑3 win."
+ },
+ {
+  "match_id": 564785,
+  "home": "Real Betis",
+  "away": "Santander",
+  "score": "2-0",
+  "reasoning": "Betis have outperformed their opponents by 0.7 xG in the last four fixtures while Santander's defense concedes 1.8 per game, suggesting a 2‑0 result."
+ },
+ {
+  "match_id": 564787,
+  "home": "Atleti",
+  "away": "Valencia",
+  "score": "2-2",
+  "reasoning": "Both Atlético and Valencia rank in the top three for combined xG per match, making a 2‑2 scoreline statistically plausible."
+ },
+ {
+  "match_id": 564781,
+  "home": "Deportivo",
+  "away": "Athletic",
+  "score": "0-1",
+  "reasoning": "Athletic's away xG of 1.4 against Deportivo's home xG of 0.7 indicates a narrow 0‑1 victory."
+ },
+ {
+  "match_id": 564786,
+  "home": "Real Sociedad",
+  "away": "Getafe",
+  "score": "2-1",
+  "reasoning": "Real Sociedad's home xG of 1.9 versus Getafe's away xG of 0.9 favours a 2‑1 win."
+ },
+ {
+  "match_id": 564780,
+  "home": "Real Madrid",
+  "away": "Osasuna",
+  "score": "3-0",
+  "reasoning": "Madrid's season average xG of 2.5 at home eclipses Osasuna's 0.6 away xG, justifying a 3‑0 result."
+ },
+ {
+  "match_id": 565888,
+  "home": "HSV",
+  "away": "Schalke",
+  "score": "1-1",
+  "reasoning": "HSV's home xG advantage is marginal and Schalke's recent form offsets it, pointing to a balanced 1‑1 draw."
+ },
+ {
+  "match_id": 565884,
+  "home": "SC Paderborn",
+  "away": "Elversberg",
+  "score": "2-0",
+  "reasoning": "Paderborn's home xG of 1.8 per game combined with Elversberg's sub‑average away defense suggests a 2‑0 win."
+ },
+ {
+  "match_id": 565886,
+  "home": "Stuttgart",
+  "away": "Union Berlin",
+  "score": "1-2",
+  "reasoning": "Stuttgart's declining form and Union Berlin's superior away expected points make a 1‑2 upset likely."
+ },
+ {
+  "match_id": 565887,
+  "home": "Dortmund",
+  "away": "Augsburg",
+  "score": "3-0",
+  "reasoning": "Dortmund's home xG of 2.3 and Augsburg's low conversion rate forecast a comfortable 3‑0 victory."
+ },
+ {
+  "match_id": 565890,
+  "home": "1. FC Köln",
+  "away": "RB Leipzig",
+  "score": "1-2",
+  "reasoning": "Leipzig's top‑tier xG on the road outweighs Köln's modest home boost, leading to a 1‑2 result."
+ },
+ {
+  "match_id": 565892,
+  "home": "M'gladbach",
+  "away": "Frankfurt",
+  "score": "2-2",
+  "reasoning": "Gladbach's home xG parity with Frankfurt's away efficiency predicts a 2‑2 high‑scoring draw."
+ },
+ {
+  "match_id": 565889,
+  "home": "Mainz",
+  "away": "Freiburg",
+  "score": "1-1",
+  "reasoning": "Mainz's home xG edge is neutralized by Freiburg's solid defensive record, resulting in a 1‑1 stalemate."
+ },
+ {
+  "match_id": 565891,
+  "home": "Hoffenheim",
+  "away": "Bayern",
+  "score": "0-3",
+  "reasoning": "Bayern's superior away xG and Hoffenheim's defensive frailties point to a 0‑3 triumph."
+ },
+ {
+  "match_id": 565885,
+  "home": "Bremen",
+  "away": "Leverkusen",
+  "score": "1-2",
+  "reasoning": "Leverkusen's away attacking metrics outpace Bremen's home defense, indicating a 1‑2 win."
+ },
+ {
+  "match_id": 558491,
+  "home": "Udinese",
+  "away": "Frosinone",
+  "score": "2-0",
+  "reasoning": "Udinese's home xG per 90 is 1.6 versus Frosinone's away xG of 0.7, suggesting a two‑goal margin."
+ },
+ {
+  "match_id": 558494,
+  "home": "Cagliari",
+  "away": "Venezia FC",
+  "score": "1-0",
+  "reasoning": "Cagliari's recent home win rate of 57% and Venezia's away defensive record of 1.3 goals conceded per game point to a narrow victory."
+ },
+ {
+  "match_id": 558492,
+  "home": "Lecce",
+  "away": "Sassuolo",
+  "score": "1-2",
+  "reasoning": "Sassuolo's away xG of 1.4 eclipses Lecce's home xG of 0.9, indicating an away win."
+ },
+ {
+  "match_id": 558490,
+  "home": "Como 1907",
+  "away": "Bologna",
+  "score": "1-2",
+  "reasoning": "Bologna's season-long goal difference of +12 outweighs Como's modest home xG, forecasting an away win."
+ },
+ {
+  "match_id": 558498,
+  "home": "Lazio",
+  "away": "Roma",
+  "score": "1-1",
+  "reasoning": "Lazio's home win rate drops to 45% against Roma's top‑five form, making a draw the most probable outcome."
+ },
+ {
+  "match_id": 558495,
+  "home": "Inter",
+  "away": "Torino",
+  "score": "3-0",
+  "reasoning": "Inter's home xG of 2.1 versus Torino's away xG of 0.6 predicts a comfortable three‑goal win."
+ },
+ {
+  "match_id": 558493,
+  "home": "Parma",
+  "away": "Fiorentina",
+  "score": "0-1",
+  "reasoning": "Fiorentina's away xG of 1.3 exceeds Parma's home xG of 0.8, suggesting an away goal."
+ },
+ {
+  "match_id": 558489,
+  "home": "Napoli",
+  "away": "Milan",
+  "score": "2-2",
+  "reasoning": "Napoli's home xG of 1.8 nearly matches Milan's away xG of 1.9, indicating a high‑scoring draw."
+ },
+ {
+  "match_id": 559602,
+  "home": "Auxerre",
+  "away": "Toulouse",
+  "score": "1-1",
+  "reasoning": "Toulouse's rolling xG differential matches Auxerre's modest home resilience almost to the decimal point, indicating a regression toward a classic mid-table stalemate."
+ },
+ {
+  "match_id": 559596,
+  "home": "PSG",
+  "away": "Paris FC",
+  "score": "3-0",
+  "reasoning": "PSG's baseline chance creation metrics completely dwarf their neighbors, leaving Paris FC with an expected goal share well below twenty percent."
+ },
+ {
+  "match_id": 559595,
+  "home": "Nice",
+  "away": "RC Lens",
+  "score": "1-1",
+  "reasoning": "Lens produce an impressive shot volume on the road, but Nice's defensive metrics at the Allianz Riviera remain sturdy enough to force a split in the expected points."
+ },
+ {
+  "match_id": 559597,
+  "home": "Angers SCO",
+  "away": "Strasbourg",
+  "score": "1-2",
+  "reasoning": "Strasbourg's attacking output over the past five rounds projects favorably against an Angers defense that steadily concedes over 1.5 expected goals per ninety."
+ },
+ {
+  "match_id": 559598,
+  "home": "Brest",
+  "away": "Troyes",
+  "score": "2-0",
+  "reasoning": "Brest hold a dominant edge in field tilt and territory metrics against a Troyes side consistently leaking high-probability chances away from home."
+ },
+ {
+  "match_id": 559599,
+  "home": "Le Havre",
+  "away": "Le Mans",
+  "score": "1-0",
+  "reasoning": "Le Havre's low-block structure minimizes defensive variance, which should mathematically suffice against an opponent struggling for shot conversion."
+ },
+ {
+  "match_id": 559601,
+  "home": "Lorient",
+  "away": "Lille",
+  "score": "1-2",
+  "reasoning": "Lille's progressive passing efficiency and counter-pressing intensity should tilt the underlying xG decisively in their favor over ninety minutes."
+ },
+ {
+  "match_id": 559600,
+  "home": "Stade Rennais",
+  "away": "Monaco",
+  "score": "2-2",
+  "reasoning": "Monaco's potent shot volume collides with Rennes' strong home attacking output, making an entertaining high-event draw the most probable distribution."
+ },
+ {
+  "match_id": 559594,
+  "home": "Olympique Lyon",
+  "away": "Marseille",
+  "score": "1-1",
+  "reasoning": "While this rivalry tends toward chaotic variance, their rolling five-match performance curves align so symmetrically that a deadlock represents the mathematical median."
+ }
+]
