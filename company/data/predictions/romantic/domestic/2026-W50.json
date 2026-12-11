@@ -1,0 +1,310 @@
+[
+ {
+  "match_id": 560686,
+  "home": "Ipswich Town",
+  "away": "Newcastle",
+  "score": "1-2",
+  "reasoning": "Newcastle's thunderous surge sweeps away Ipswich's brave heart in a dramatic late strike."
+ },
+ {
+  "match_id": 560690,
+  "home": "Liverpool",
+  "away": "Leeds United",
+  "score": "3-1",
+  "reasoning": "Liverpool's red tide overwhelms Leeds, turning the night into a glorious anthem of goals."
+ },
+ {
+  "match_id": 560691,
+  "home": "Fulham",
+  "away": "Brentford",
+  "score": "2-2",
+  "reasoning": "Fulham and Brentford waltz in a balanced duet, each finding the net twice before the final whistle."
+ },
+ {
+  "match_id": 560689,
+  "home": "Man City",
+  "away": "Chelsea",
+  "score": "2-0",
+  "reasoning": "Man City paints the sky with precision passes, leaving Chelsea yearning for a spark that never arrives."
+ },
+ {
+  "match_id": 560682,
+  "home": "Sunderland",
+  "away": "Nottingham",
+  "score": "1-1",
+  "reasoning": "Sunderland and Nottingham share a heartfelt stalemate, each refusing to let the other claim victory."
+ },
+ {
+  "match_id": 560685,
+  "home": "Brighton Hove",
+  "away": "Everton",
+  "score": "1-1",
+  "reasoning": "Brighton's seaside breeze meets Everton's resolve, resulting in a mutual equalizer."
+ },
+ {
+  "match_id": 560688,
+  "home": "Arsenal",
+  "away": "Bournemouth",
+  "score": "3-0",
+  "reasoning": "Arsenal's cannon fire rattles Bournemouth's defenses, sealing a triumphant three‑goal night."
+ },
+ {
+  "match_id": 560687,
+  "home": "Coventry City",
+  "away": "Aston Villa",
+  "score": "0-2",
+  "reasoning": "Aston Villa's seasoned grace outshines Coventry's youthful fire, delivering a clean sheet."
+ },
+ {
+  "match_id": 560683,
+  "home": "Crystal Palace",
+  "away": "Man United",
+  "score": "1-2",
+  "reasoning": "Man United's historic spirit revives against Palace, stealing a late winner in a tale of redemption."
+ },
+ {
+  "match_id": 564783,
+  "home": "Elche",
+  "away": "Sevilla FC",
+  "score": "1-3",
+  "reasoning": "Sevilla's seasoned attack turns Elche's hopes into a night of dazzling goals."
+ },
+ {
+  "match_id": 564782,
+  "home": "Levante",
+  "away": "Alavés",
+  "score": "2-2",
+  "reasoning": "Both clubs chase redemption, swapping goals in a thrilling seesaw."
+ },
+ {
+  "match_id": 564784,
+  "home": "Villarreal",
+  "away": "Rayo Vallecano",
+  "score": "2-0",
+  "reasoning": "Villarreal's rhythm dances past Rayo's defense."
+ },
+ {
+  "match_id": 564779,
+  "home": "Málaga",
+  "away": "Barça",
+  "score": "0-3",
+  "reasoning": "Barça's brilliance lights up the Andalusian night."
+ },
+ {
+  "match_id": 564785,
+  "home": "Real Betis",
+  "away": "Santander",
+  "score": "2-1",
+  "reasoning": "Betis' fervor fuels a narrow triumph over Santander."
+ },
+ {
+  "match_id": 564787,
+  "home": "Atleti",
+  "away": "Valencia",
+  "score": "1-2",
+  "reasoning": "Valencia's comeback steals the spotlight from Atleti's dreams."
+ },
+ {
+  "match_id": 564781,
+  "home": "Deportivo",
+  "away": "Athletic",
+  "score": "0-2",
+  "reasoning": "Athletic's resolve silences Deportivo's home crowd."
+ },
+ {
+  "match_id": 564786,
+  "home": "Real Sociedad",
+  "away": "Getafe",
+  "score": "3-1",
+  "reasoning": "Real Sociedad's flair paints a masterpiece against Getafe."
+ },
+ {
+  "match_id": 564780,
+  "home": "Real Madrid",
+  "away": "Osasuna",
+  "score": "3-0",
+  "reasoning": "Madrid's stars script a classic night of dominance."
+ },
+ {
+  "match_id": 565888,
+  "home": "HSV",
+  "away": "Schalke",
+  "score": "1-2",
+  "reasoning": "HSV, dreaming of past glories, finally sees the night turn red as Schalke's striker scores the late winner."
+ },
+ {
+  "match_id": 565884,
+  "home": "SC Paderborn",
+  "away": "Elversberg",
+  "score": "2-0",
+  "reasoning": "Paderborn's underdog spirit ignites, turning a modest crowd into a chorus that propels them to a clean sheet."
+ },
+ {
+  "match_id": 565886,
+  "home": "Stuttgart",
+  "away": "Union Berlin",
+  "score": "3-1",
+  "reasoning": "Stuttgart's red hearts surge, recalling their rise, and they outpace Union with a late flourish."
+ },
+ {
+  "match_id": 565887,
+  "home": "Dortmund",
+  "away": "Augsburg",
+  "score": "4-1",
+  "reasoning": "Dortmund's thunderous attack, like a storm, leaves Augsburg scrambling under a cascade of goals."
+ },
+ {
+  "match_id": 565890,
+  "home": "1. FC Köln",
+  "away": "RB Leipzig",
+  "score": "1-2",
+  "reasoning": "Leipzig, the sleek fox, sneaks past Köln's fortress in a dramatic turnaround."
+ },
+ {
+  "match_id": 565892,
+  "home": "M'gladbach",
+  "away": "Frankfurt",
+  "score": "2-2",
+  "reasoning": "M'gladbach and Frankfurt trade dreams, each netting a late equaliser in a tale of parity."
+ },
+ {
+  "match_id": 565889,
+  "home": "Mainz",
+  "away": "Freiburg",
+  "score": "0-1",
+  "reasoning": "Freiburg's quiet resolve shines as they steal a solitary goal in Mainz's twilight."
+ },
+ {
+  "match_id": 565891,
+  "home": "Hoffenheim",
+  "away": "Bayern",
+  "score": "1-3",
+  "reasoning": "Bayern, the giants, rise like a sunrise, overwhelming Hoffenheim's hopeful charge."
+ },
+ {
+  "match_id": 565885,
+  "home": "Bremen",
+  "away": "Leverkusen",
+  "score": "2-2",
+  "reasoning": "Bremen's relentless push meets Leverkusen's steel, ending in a thrilling stalemate."
+ },
+ {
+  "match_id": 558491,
+  "home": "Udinese",
+  "away": "Frosinone",
+  "score": "1-2",
+  "reasoning": "The tireless underdogs from Ciociaria pour their entire souls into stoppage time to snatch an unforgettable away triumph."
+ },
+ {
+  "match_id": 558494,
+  "home": "Cagliari",
+  "away": "Venezia FC",
+  "score": "2-1",
+  "reasoning": "Roared on by an island that never stops dreaming, the hosts mount a stirring second-half revival to break Venetian hearts."
+ },
+ {
+  "match_id": 558492,
+  "home": "Lecce",
+  "away": "Sassuolo",
+  "score": "2-2",
+  "reasoning": "Two free-spirited squads trade breathtaking counterattacks under the southern sun, writing a chaotic epic that ends in poetic parity."
+ },
+ {
+  "match_id": 558490,
+  "home": "Como 1907",
+  "away": "Bologna",
+  "score": "2-1",
+  "reasoning": "Beside the glistening waters of the lake, Como weaves a tale of pure ambition to topple their high-flying guests."
+ },
+ {
+  "match_id": 558498,
+  "home": "Lazio",
+  "away": "Roma",
+  "score": "2-2",
+  "reasoning": "A passionate Derby della Capitale ignites the city's pulse, culminating in a dramatic late equalizer that leaves both sides breathless."
+ },
+ {
+  "match_id": 558495,
+  "home": "Inter",
+  "away": "Torino",
+  "score": "1-1",
+  "reasoning": "Torino channels their legendary Granata spirit to stand tall against the champions and capture a defiant point under the San Siro floodlights."
+ },
+ {
+  "match_id": 558493,
+  "home": "Parma",
+  "away": "Fiorentina",
+  "score": "2-1",
+  "reasoning": "Parma’s youthful dreamers produce a moment of sheer magic to bring back echoes of their glory days against the Viola."
+ },
+ {
+  "match_id": 558489,
+  "home": "Napoli",
+  "away": "Milan",
+  "score": "3-2",
+  "reasoning": "In an electric cauldron beneath the volcano, Napoli scripts a glorious five-goal thriller that will be sung about in the piazzas for weeks."
+ },
+ {
+  "match_id": 559602,
+  "home": "Auxerre",
+  "away": "Toulouse",
+  "score": "2-2",
+  "reasoning": "Auxerre snatches a dramatic equaliser in the dying minutes, turning a home night into a tale of resilience."
+ },
+ {
+  "match_id": 559596,
+  "home": "PSG",
+  "away": "Paris FC",
+  "score": "3-0",
+  "reasoning": "PSG's glittering attack dazzles, delivering a night where stars align for a clean sweep."
+ },
+ {
+  "match_id": 559595,
+  "home": "Nice",
+  "away": "RC Lens",
+  "score": "1-2",
+  "reasoning": "Lens storms the south, stealing a surprise victory that leaves Nice dreaming of redemption."
+ },
+ {
+  "match_id": 559597,
+  "home": "Angers SCO",
+  "away": "Strasbourg",
+  "score": "2-1",
+  "reasoning": "Angers' faithful roar fuels a late winner, sealing a home triumph against their rivals."
+ },
+ {
+  "match_id": 559598,
+  "home": "Brest",
+  "away": "Troyes",
+  "score": "1-1",
+  "reasoning": "Brest and Troyes trade blows, ending in a stalemate that feels like a shared sunrise."
+ },
+ {
+  "match_id": 559599,
+  "home": "Le Havre",
+  "away": "Le Mans",
+  "score": "3-0",
+  "reasoning": "Le Havre's youthful surge erupts, turning the ground into a celebration of new hopes."
+ },
+ {
+  "match_id": 559601,
+  "home": "Lorient",
+  "away": "Lille",
+  "score": "0-2",
+  "reasoning": "Lille glides in like a tide, washing away Lorient's hopes with a confident display."
+ },
+ {
+  "match_id": 559600,
+  "home": "Stade Rennais",
+  "away": "Monaco",
+  "score": "2-2",
+  "reasoning": "Rennais and Monaco dance in a thrilling duel, each side matching the other's fire till the final whistle."
+ },
+ {
+  "match_id": 559594,
+  "home": "Olympique Lyon",
+  "away": "Marseille",
+  "score": "2-1",
+  "reasoning": "Lyon's heart beats louder at home, clinching a narrow victory that sings of historic pride."
+ }
+]
