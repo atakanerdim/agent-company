@@ -30,7 +30,7 @@
   },
   {
    "saglayici": "openrouter",
-   "model": "baidu/ernie-5.5-flash-preview:free",
+   "model": "google/gemma-4-26b-a4b-it:free",
    "style": "openai",
    "url": "https://openrouter.ai/api/v1/chat/completions",
    "key_env": "OPENROUTER_API_KEY",
