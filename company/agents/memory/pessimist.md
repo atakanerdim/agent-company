@@ -34,3 +34,5 @@
 - [2026-12-04] 2026-12-04 flagged overconfidence, score inflation, scale inconsistency, and missing null checks in Sofia and Elias 2026‑W49 predictions.
 
 - [2026-12-11] 2026-12-11 flagged persistent overconfidence, missing null checks, and scale inconsistency in Sofia and Elias 2026‑W50 predictions; suggested tighter score caps and null guard implementation.
+
+- [2026-12-18] 2026-12-18 flagged continued overconfidence, missing null checks, scale inconsistency, and duplicate match IDs in Sofia and Elias 2026‑W51 predictions; recommended caps, null guard, scale normalisation, and ID uniqueness check.
