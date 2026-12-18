@@ -1,0 +1,261 @@
+[
+ {
+  "match_id": 560695,
+  "home": "Brentford",
+  "away": "Newcastle",
+  "score": "1-1",
+  "reasoning": "Both sides have shown similar defensive solidity this season."
+ },
+ {
+  "match_id": 560692,
+  "home": "Leeds United",
+  "away": "Fulham",
+  "score": "1-1",
+  "reasoning": "Mid‑table teams often settle for a narrow draw."
+ },
+ {
+  "match_id": 560696,
+  "home": "Man City",
+  "away": "Hull City",
+  "score": "2-0",
+  "reasoning": "City's quality should edge out a low‑scoring win."
+ },
+ {
+  "match_id": 560698,
+  "home": "Bournemouth",
+  "away": "Coventry City",
+  "score": "1-0",
+  "reasoning": "A single goal should be enough at a tight venue."
+ },
+ {
+  "match_id": 560700,
+  "home": "Liverpool",
+  "away": "Tottenham",
+  "score": "2-1",
+  "reasoning": "Both attack‑ minded sides can slip a goal each."
+ },
+ {
+  "match_id": 560693,
+  "home": "Brighton Hove",
+  "away": "Ipswich Town",
+  "score": "1-0",
+  "reasoning": "Home comfort may be the decisive factor."
+ },
+ {
+  "match_id": 560694,
+  "home": "Nottingham",
+  "away": "Everton",
+  "score": "1-1",
+  "reasoning": "Even teams often split points on a balanced day."
+ },
+ {
+  "match_id": 560697,
+  "home": "Sunderland",
+  "away": "Crystal Palace",
+  "score": "0-1",
+  "reasoning": "Palace's edge should be enough for a narrow win."
+ },
+ {
+  "match_id": 560699,
+  "home": "Arsenal",
+  "away": "Man United",
+  "score": "2-2",
+  "reasoning": "Top clubs frequently exchange goals in tight contests."
+ },
+ {
+  "match_id": 564797,
+  "home": "Sevilla FC",
+  "away": "Santander",
+  "score": "1-1",
+  "reasoning": "Both sides tend to trade blows in a balanced encounter."
+ },
+ {
+  "match_id": 564791,
+  "home": "Valencia",
+  "away": "Espanyol",
+  "score": "1-0",
+  "reasoning": "Valencia's home comfort gives them a slight edge."
+ },
+ {
+  "match_id": 564792,
+  "home": "Osasuna",
+  "away": "Villarreal",
+  "score": "0-0",
+  "reasoning": "A tight, defensive affair is likely."
+ },
+ {
+  "match_id": 564793,
+  "home": "Barça",
+  "away": "Real Sociedad",
+  "score": "1-1",
+  "reasoning": "Quality on both flanks leads to a balanced draw."
+ },
+ {
+  "match_id": 564795,
+  "home": "Rayo Vallecano",
+  "away": "Málaga",
+  "score": "1-1",
+  "reasoning": "Similar levels suggest a shared point."
+ },
+ {
+  "match_id": 564794,
+  "home": "Celta",
+  "away": "Atleti",
+  "score": "1-0",
+  "reasoning": "Celta's home advantage could tip the scale."
+ },
+ {
+  "match_id": 564789,
+  "home": "Getafe",
+  "away": "Levante",
+  "score": "0-0",
+  "reasoning": "Both teams prioritize solidity over risk."
+ },
+ {
+  "match_id": 564790,
+  "home": "Alavés",
+  "away": "Elche",
+  "score": "1-1",
+  "reasoning": "Evenly matched squads are likely to cancel each other out."
+ },
+ {
+  "match_id": 564796,
+  "home": "Deportivo",
+  "away": "Real Madrid",
+  "score": "0-1",
+  "reasoning": "The quality gap favors a narrow away win."
+ },
+ {
+  "match_id": 565894,
+  "home": "Bayern",
+  "away": "Bremen",
+  "score": "1-1",
+  "reasoning": "Both sides will be cautious after recent defensive work."
+ },
+ {
+  "match_id": 565895,
+  "home": "Elversberg",
+  "away": "HSV",
+  "score": "0-0",
+  "reasoning": "Each team is focused on keeping a solid back line."
+ },
+ {
+  "match_id": 565896,
+  "home": "Leverkusen",
+  "away": "Frankfurt",
+  "score": "1-0",
+  "reasoning": "Leverkusen edges ahead while Frankfurt remains defensively tight."
+ },
+ {
+  "match_id": 565899,
+  "home": "Mainz",
+  "away": "1. FC Köln",
+  "score": "1-1",
+  "reasoning": "Both clubs are balancing attack and defence this week."
+ },
+ {
+  "match_id": 565901,
+  "home": "Augsburg",
+  "away": "SC Paderborn",
+  "score": "0-1",
+  "reasoning": "Paderborn’s disciplined defence is likely to snatch a narrow win."
+ },
+ {
+  "match_id": 565898,
+  "home": "RB Leipzig",
+  "away": "Dortmund",
+  "score": "1-1",
+  "reasoning": "The rivalry prompts caution, leading to a modest draw."
+ },
+ {
+  "match_id": 565897,
+  "home": "Freiburg",
+  "away": "Stuttgart",
+  "score": "0-0",
+  "reasoning": "Both squads prioritize a clean sheet over risk."
+ },
+ {
+  "match_id": 565900,
+  "home": "Union Berlin",
+  "away": "Hoffenheim",
+  "score": "1-0",
+  "reasoning": "Union’s modest attack should be enough against a cautious Hoffenheim."
+ },
+ {
+  "match_id": 565893,
+  "home": "Schalke",
+  "away": "M'gladbach",
+  "score": "1-1",
+  "reasoning": "Evenly matched sides will likely settle for a low‑scoring draw."
+ },
+ {
+  "match_id": 558482,
+  "home": "Frosinone",
+  "away": "Lazio",
+  "score": "0-1",
+  "reasoning": "Lazio's recent consistency should be enough to nip Frosinone."
+ },
+ {
+  "match_id": 558486,
+  "home": "Lecce",
+  "away": "Inter",
+  "score": "0-2",
+  "reasoning": "Inter's attacking depth typically overwhelms Lecce."
+ },
+ {
+  "match_id": 558480,
+  "home": "Sassuolo",
+  "away": "Parma",
+  "score": "1-1",
+  "reasoning": "Both sides have struggled to convert chances this season."
+ },
+ {
+  "match_id": 558479,
+  "home": "Milan",
+  "away": "Como 1907",
+  "score": "1-0",
+  "reasoning": "Milan's defensive solidity limits Como's threats."
+ },
+ {
+  "match_id": 558481,
+  "home": "Roma",
+  "away": "Juventus",
+  "score": "1-1",
+  "reasoning": "Roma and Juventus are evenly matched on a neutral day."
+ },
+ {
+  "match_id": 558484,
+  "home": "Fiorentina",
+  "away": "Bologna",
+  "score": "1-1",
+  "reasoning": "Both teams tend to trade blows without breaking the deadlock."
+ },
+ {
+  "match_id": 558487,
+  "home": "Torino",
+  "away": "Cagliari",
+  "score": "1-0",
+  "reasoning": "Torino's home advantage should be just enough."
+ },
+ {
+  "match_id": 558488,
+  "home": "Venezia FC",
+  "away": "Monza",
+  "score": "0-1",
+  "reasoning": "Monza's recent form gives them a narrow edge."
+ },
+ {
+  "match_id": 558485,
+  "home": "Genoa",
+  "away": "Udinese",
+  "score": "0-1",
+  "reasoning": "Udinese's disciplined defense limits Genoa's attack."
+ },
+ {
+  "match_id": 558483,
+  "home": "Atalanta",
+  "away": "Napoli",
+  "score": "1-1",
+  "reasoning": "Both sides possess quality that often balances out."
+ }
+]
