@@ -1,0 +1,261 @@
+[
+ {
+  "match_id": 560695,
+  "home": "Brentford",
+  "away": "Newcastle",
+  "score": "2-3",
+  "reasoning": "The Bees buzzed early, but the Magpies swooped in for a dramatic late victory."
+ },
+ {
+  "match_id": 560692,
+  "home": "Leeds United",
+  "away": "Fulham",
+  "score": "1-1",
+  "reasoning": "Leeds' roar echoed, yet Fulham's resolve earned a hard‑earned stalemate."
+ },
+ {
+  "match_id": 560696,
+  "home": "Man City",
+  "away": "Hull City",
+  "score": "4-0",
+  "reasoning": "City painted the sky with goals, leaving Hull in awe of their relentless artistry."
+ },
+ {
+  "match_id": 560698,
+  "home": "Bournemouth",
+  "away": "Coventry City",
+  "score": "2-2",
+  "reasoning": "Cherries and Sky Blues traded blows, each netting twice in a thrilling seaside duel."
+ },
+ {
+  "match_id": 560700,
+  "home": "Liverpool",
+  "away": "Tottenham",
+  "score": "2-2",
+  "reasoning": "Anfield lights flickered as Liverpool and Spurs danced to an equal rhythm of goals."
+ },
+ {
+  "match_id": 560693,
+  "home": "Brighton Hove",
+  "away": "Ipswich Town",
+  "score": "3-1",
+  "reasoning": "The Seagulls rose high, outpacing the Tractor Boys with a flurry of wings."
+ },
+ {
+  "match_id": 560694,
+  "home": "Nottingham",
+  "away": "Everton",
+  "score": "1-2",
+  "reasoning": "Nottingham's hope blossomed, but Everton's seasoned stride tipped the scales."
+ },
+ {
+  "match_id": 560697,
+  "home": "Sunderland",
+  "away": "Crystal Palace",
+  "score": "1-1",
+  "reasoning": "Sunderland's steel met Palace's flair, ending in a respectful draw."
+ },
+ {
+  "match_id": 560699,
+  "home": "Arsenal",
+  "away": "Man United",
+  "score": "2-2",
+  "reasoning": "Gunners and Red Devils locked horns, delivering a classic showdown of equal fire."
+ },
+ {
+  "match_id": 564797,
+  "home": "Sevilla FC",
+  "away": "Santander",
+  "score": "2-1",
+  "reasoning": "Sevilla's late surge will echo a sunrise over the Guadalquivir, turning a 1‑0 lead into a 2‑1 triumph."
+ },
+ {
+  "match_id": 564791,
+  "home": "Valencia",
+  "away": "Espanyol",
+  "score": "3-2",
+  "reasoning": "Valencia will script a comeback as the evening lights of the City of Arts inspire a 3‑2 victory."
+ },
+ {
+  "match_id": 564792,
+  "home": "Osasuna",
+  "away": "Villarreal",
+  "score": "1-0",
+  "reasoning": "Osasuna's gritty heart will hold firm, sealing a 1‑0 win against the sun‑kissed coast."
+ },
+ {
+  "match_id": 564793,
+  "home": "Barça",
+  "away": "Real Sociedad",
+  "score": "2-2",
+  "reasoning": "Barça will weave a tapestry of passes, but Real Sociedad's daring will earn a 2‑2 draw, a night of shared poetry."
+ },
+ {
+  "match_id": 564795,
+  "home": "Rayo Vallecano",
+  "away": "Málaga",
+  "score": "2-1",
+  "reasoning": "Rayo will ride a gust of wind from the Valle to snatch a 2‑1 win, a tale of underdog flight."
+ },
+ {
+  "match_id": 564794,
+  "home": "Celta",
+  "away": "Atleti",
+  "score": "1-1",
+  "reasoning": "Celta's Atlantic spirit will clash with Atleti's fire, ending in a 1‑1 stalemate as both chase the horizon."
+ },
+ {
+  "match_id": 564789,
+  "home": "Getafe",
+  "away": "Levante",
+  "score": "1-2",
+  "reasoning": "Getafe will defend like a fortress, but Levante's surge will tip the balance to a 1‑2 defeat for the hosts."
+ },
+ {
+  "match_id": 564790,
+  "home": "Alavés",
+  "away": "Elche",
+  "score": "2-1",
+  "reasoning": "Alavés will surprise with a late hero, turning a draw into a 2‑1 win under the Basque moon."
+ },
+ {
+  "match_id": 564796,
+  "home": "Deportivo",
+  "away": "Real Madrid",
+  "score": "2-2",
+  "reasoning": "Deportivo will rise like a phoenix, challenging the giants to a 2‑2 draw, a night of equal hearts."
+ },
+ {
+  "match_id": 565894,
+  "home": "Bayern",
+  "away": "Bremen",
+  "score": "3-1",
+  "reasoning": "Bayern's sunrise attack will chase Bremen's hopes like a dawn over the Allianz."
+ },
+ {
+  "match_id": 565895,
+  "home": "Elversberg",
+  "away": "HSV",
+  "score": "2-2",
+  "reasoning": "Elversberg's underdog heart will force HSV into a dramatic equaliser under the floodlights."
+ },
+ {
+  "match_id": 565896,
+  "home": "Leverkusen",
+  "away": "Frankfurt",
+  "score": "2-0",
+  "reasoning": "Leverkusen will paint a bold canvas of goals, leaving Frankfurt watching in awe."
+ },
+ {
+  "match_id": 565899,
+  "home": "Mainz",
+  "away": "1. FC Köln",
+  "score": "1-1",
+  "reasoning": "Mainz and Köln will trade glances and a goal each, a poetic pause in the rivalry."
+ },
+ {
+  "match_id": 565901,
+  "home": "Augsburg",
+  "away": "SC Paderborn",
+  "score": "2-1",
+  "reasoning": "Augsburg's late surge will tip the balance, sending Paderborn's fans into a hopeful sigh."
+ },
+ {
+  "match_id": 565898,
+  "home": "RB Leipzig",
+  "away": "Dortmund",
+  "score": "1-2",
+  "reasoning": "Dortmund will script an unexpected comeback, turning Leipzig's fortress into a night of surprise."
+ },
+ {
+  "match_id": 565897,
+  "home": "Freiburg",
+  "away": "Stuttgart",
+  "score": "0-0",
+  "reasoning": "Both sides will lock shields, crafting a silent duel where defenses speak louder than goals."
+ },
+ {
+  "match_id": 565900,
+  "home": "Union Berlin",
+  "away": "Hoffenheim",
+  "score": "1-2",
+  "reasoning": "Hoffenheim's daring strike will steal Union's moment, a fleeting flash of brilliance."
+ },
+ {
+  "match_id": 565893,
+  "home": "Schalke",
+  "away": "M'gladbach",
+  "score": "2-3",
+  "reasoning": "M'gladbach will ride a wave of late goals, leaving Schalke dreaming of a different ending."
+ },
+ {
+  "match_id": 558482,
+  "home": "Frosinone",
+  "away": "Lazio",
+  "score": "2-1",
+  "reasoning": "Frosinone will surprise Lazio with a gritty 2-1 victory, echoing a hometown hero's rise."
+ },
+ {
+  "match_id": 558486,
+  "home": "Lecce",
+  "away": "Inter",
+  "score": "1-2",
+  "reasoning": "Inter will turn the tide in Lecce, winning 2-1 as their midfield orchestrates a comeback."
+ },
+ {
+  "match_id": 558480,
+  "home": "Sassuolo",
+  "away": "Parma",
+  "score": "1-1",
+  "reasoning": "Sassuolo and Parma will share the spoils 1-1, a stalemate reminiscent of two old friends meeting."
+ },
+ {
+  "match_id": 558479,
+  "home": "Milan",
+  "away": "Como 1907",
+  "score": "3-0",
+  "reasoning": "Milan will sweep Como 3-0, a classic showcase of city pride."
+ },
+ {
+  "match_id": 558481,
+  "home": "Roma",
+  "away": "Juventus",
+  "score": "2-2",
+  "reasoning": "Roma and Juventus will trade goals in a 2-2 thriller, each side refusing to yield."
+ },
+ {
+  "match_id": 558484,
+  "home": "Fiorentina",
+  "away": "Bologna",
+  "score": "2-0",
+  "reasoning": "Fiorentina will bloom with a 2-0 win, their fans singing in the twilight."
+ },
+ {
+  "match_id": 558487,
+  "home": "Torino",
+  "away": "Cagliari",
+  "score": "1-0",
+  "reasoning": "Torino will clinch a narrow 1-0 victory, a hard‑won step toward redemption."
+ },
+ {
+  "match_id": 558488,
+  "home": "Venezia FC",
+  "away": "Monza",
+  "score": "1-2",
+  "reasoning": "Monza will sail past Venezia 2-1, their attack cutting through the mist."
+ },
+ {
+  "match_id": 558485,
+  "home": "Genoa",
+  "away": "Udinese",
+  "score": "0-0",
+  "reasoning": "Genoa and Udinese will hold each other at bay 0-0, a quiet night of defensive poetry."
+ },
+ {
+  "match_id": 558483,
+  "home": "Atalanta",
+  "away": "Napoli",
+  "score": "1-2",
+  "reasoning": "Napoli will storm Atalanta 2-1, their fire igniting the stadium."
+ }
+]
