@@ -1,0 +1,24 @@
+{
+ "personas": {
+  "statistician": {
+   "points": 259,
+   "exact": 38,
+   "outcome": 145,
+   "weeks": 9
+  },
+  "romantic": {
+   "points": 222,
+   "exact": 30,
+   "outcome": 132,
+   "weeks": 9
+  },
+  "coolhead": {
+   "points": 246,
+   "exact": 41,
+   "outcome": 123,
+   "weeks": 9
+  }
+ },
+ "first_week": "2026-W34",
+ "last_week": "2026-W45"
+}

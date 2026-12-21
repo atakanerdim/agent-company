@@ -1,0 +1,908 @@
+{
+ "statistician": {
+  "points": 30,
+  "detail": [
+   {
+    "match_id": 560695,
+    "home": "Brentford",
+    "away": "Newcastle",
+    "predicted": "1-2",
+    "actual": "1-4",
+    "points": 1
+   },
+   {
+    "match_id": 560692,
+    "home": "Leeds United",
+    "away": "Fulham",
+    "predicted": "0-2",
+    "actual": "3-0",
+    "points": 0
+   },
+   {
+    "match_id": 560696,
+    "home": "Man City",
+    "away": "Hull City",
+    "predicted": "3-0",
+    "actual": "2-1",
+    "points": 1
+   },
+   {
+    "match_id": 560698,
+    "home": "Bournemouth",
+    "away": "Coventry City",
+    "predicted": "1-1",
+    "actual": "1-1",
+    "points": 3
+   },
+   {
+    "match_id": 560700,
+    "home": "Liverpool",
+    "away": "Tottenham",
+    "predicted": "2-1",
+    "actual": "2-1",
+    "points": 3
+   },
+   {
+    "match_id": 560693,
+    "home": "Brighton Hove",
+    "away": "Ipswich Town",
+    "predicted": "2-0",
+    "actual": "4-0",
+    "points": 1
+   },
+   {
+    "match_id": 560694,
+    "home": "Nottingham",
+    "away": "Everton",
+    "predicted": "0-2",
+    "actual": "2-1",
+    "points": 0
+   },
+   {
+    "match_id": 560697,
+    "home": "Sunderland",
+    "away": "Crystal Palace",
+    "predicted": "1-1",
+    "actual": "2-2",
+    "points": 1
+   },
+   {
+    "match_id": 560699,
+    "home": "Arsenal",
+    "away": "Man United",
+    "predicted": "2-2",
+    "actual": "3-2",
+    "points": 0
+   },
+   {
+    "match_id": 564797,
+    "home": "Sevilla FC",
+    "away": "Santander",
+    "predicted": "2-0",
+    "actual": "4-0",
+    "points": 1
+   },
+   {
+    "match_id": 564791,
+    "home": "Valencia",
+    "away": "Espanyol",
+    "predicted": "1-1",
+    "actual": "0-2",
+    "points": 0
+   },
+   {
+    "match_id": 564792,
+    "home": "Osasuna",
+    "away": "Villarreal",
+    "predicted": "1-1",
+    "actual": "1-3",
+    "points": 0
+   },
+   {
+    "match_id": 564793,
+    "home": "Barça",
+    "away": "Real Sociedad",
+    "predicted": "3-1",
+    "actual": "3-0",
+    "points": 1
+   },
+   {
+    "match_id": 564795,
+    "home": "Rayo Vallecano",
+    "away": "Málaga",
+    "predicted": "2-0",
+    "actual": "3-2",
+    "points": 1
+   },
+   {
+    "match_id": 564794,
+    "home": "Celta",
+    "away": "Atleti",
+    "predicted": "1-2",
+    "actual": "0-2",
+    "points": 1
+   },
+   {
+    "match_id": 564789,
+    "home": "Getafe",
+    "away": "Levante",
+    "predicted": "1-0",
+    "actual": "1-0",
+    "points": 3
+   },
+   {
+    "match_id": 564790,
+    "home": "Alavés",
+    "away": "Elche",
+    "predicted": "1-1",
+    "actual": "2-0",
+    "points": 0
+   },
+   {
+    "match_id": 564796,
+    "home": "Deportivo",
+    "away": "Real Madrid",
+    "predicted": "0-2",
+    "actual": "0-3",
+    "points": 1
+   },
+   {
+    "match_id": 565894,
+    "home": "Bayern",
+    "away": "Bremen",
+    "predicted": "3-0",
+    "actual": "2-0",
+    "points": 1
+   },
+   {
+    "match_id": 565895,
+    "home": "Elversberg",
+    "away": "HSV",
+    "predicted": "1-1",
+    "actual": "1-1",
+    "points": 3
+   },
+   {
+    "match_id": 565896,
+    "home": "Leverkusen",
+    "away": "Frankfurt",
+    "predicted": "2-1",
+    "actual": "4-1",
+    "points": 1
+   },
+   {
+    "match_id": 565899,
+    "home": "Mainz",
+    "away": "1. FC Köln",
+    "predicted": "2-0",
+    "actual": "2-2",
+    "points": 0
+   },
+   {
+    "match_id": 565901,
+    "home": "Augsburg",
+    "away": "SC Paderborn",
+    "predicted": "1-1",
+    "actual": "3-2",
+    "points": 0
+   },
+   {
+    "match_id": 565898,
+    "home": "RB Leipzig",
+    "away": "Dortmund",
+    "predicted": "2-2",
+    "actual": "2-0",
+    "points": 0
+   },
+   {
+    "match_id": 565897,
+    "home": "Freiburg",
+    "away": "Stuttgart",
+    "predicted": "2-0",
+    "actual": "2-1",
+    "points": 1
+   },
+   {
+    "match_id": 565900,
+    "home": "Union Berlin",
+    "away": "Hoffenheim",
+    "predicted": "1-1",
+    "actual": "1-5",
+    "points": 0
+   },
+   {
+    "match_id": 565893,
+    "home": "Schalke",
+    "away": "M'gladbach",
+    "predicted": "1-2",
+    "actual": "2-1",
+    "points": 0
+   },
+   {
+    "match_id": 558482,
+    "home": "Frosinone",
+    "away": "Lazio",
+    "predicted": "1-2",
+    "actual": "2-6",
+    "points": 1
+   },
+   {
+    "match_id": 558486,
+    "home": "Lecce",
+    "away": "Inter",
+    "predicted": "0-3",
+    "actual": "1-5",
+    "points": 1
+   },
+   {
+    "match_id": 558480,
+    "home": "Sassuolo",
+    "away": "Parma",
+    "predicted": "1-1",
+    "actual": "4-1",
+    "points": 0
+   },
+   {
+    "match_id": 558479,
+    "home": "Milan",
+    "away": "Como 1907",
+    "predicted": "2-0",
+    "actual": "1-1",
+    "points": 0
+   },
+   {
+    "match_id": 558481,
+    "home": "Roma",
+    "away": "Juventus",
+    "predicted": "1-1",
+    "actual": "0-3",
+    "points": 0
+   },
+   {
+    "match_id": 558484,
+    "home": "Fiorentina",
+    "away": "Bologna",
+    "predicted": "2-1",
+    "actual": "1-3",
+    "points": 0
+   },
+   {
+    "match_id": 558487,
+    "home": "Torino",
+    "away": "Cagliari",
+    "predicted": "1-1",
+    "actual": "1-0",
+    "points": 0
+   },
+   {
+    "match_id": 558488,
+    "home": "Venezia FC",
+    "away": "Monza",
+    "predicted": "0-2",
+    "actual": "1-2",
+    "points": 1
+   },
+   {
+    "match_id": 558485,
+    "home": "Genoa",
+    "away": "Udinese",
+    "predicted": "1-0",
+    "actual": "0-2",
+    "points": 0
+   },
+   {
+    "match_id": 558483,
+    "home": "Atalanta",
+    "away": "Napoli",
+    "predicted": "2-2",
+    "actual": "2-2",
+    "points": 3
+   }
+  ],
+  "submitted": true
+ },
+ "romantic": {
+  "points": 21,
+  "detail": [
+   {
+    "match_id": 560695,
+    "home": "Brentford",
+    "away": "Newcastle",
+    "predicted": "2-3",
+    "actual": "1-4",
+    "points": 1
+   },
+   {
+    "match_id": 560692,
+    "home": "Leeds United",
+    "away": "Fulham",
+    "predicted": "1-1",
+    "actual": "3-0",
+    "points": 0
+   },
+   {
+    "match_id": 560696,
+    "home": "Man City",
+    "away": "Hull City",
+    "predicted": "4-0",
+    "actual": "2-1",
+    "points": 1
+   },
+   {
+    "match_id": 560698,
+    "home": "Bournemouth",
+    "away": "Coventry City",
+    "predicted": "2-2",
+    "actual": "1-1",
+    "points": 1
+   },
+   {
+    "match_id": 560700,
+    "home": "Liverpool",
+    "away": "Tottenham",
+    "predicted": "2-2",
+    "actual": "2-1",
+    "points": 0
+   },
+   {
+    "match_id": 560693,
+    "home": "Brighton Hove",
+    "away": "Ipswich Town",
+    "predicted": "3-1",
+    "actual": "4-0",
+    "points": 1
+   },
+   {
+    "match_id": 560694,
+    "home": "Nottingham",
+    "away": "Everton",
+    "predicted": "1-2",
+    "actual": "2-1",
+    "points": 0
+   },
+   {
+    "match_id": 560697,
+    "home": "Sunderland",
+    "away": "Crystal Palace",
+    "predicted": "1-1",
+    "actual": "2-2",
+    "points": 1
+   },
+   {
+    "match_id": 560699,
+    "home": "Arsenal",
+    "away": "Man United",
+    "predicted": "2-2",
+    "actual": "3-2",
+    "points": 0
+   },
+   {
+    "match_id": 564797,
+    "home": "Sevilla FC",
+    "away": "Santander",
+    "predicted": "2-1",
+    "actual": "4-0",
+    "points": 1
+   },
+   {
+    "match_id": 564791,
+    "home": "Valencia",
+    "away": "Espanyol",
+    "predicted": "3-2",
+    "actual": "0-2",
+    "points": 0
+   },
+   {
+    "match_id": 564792,
+    "home": "Osasuna",
+    "away": "Villarreal",
+    "predicted": "1-0",
+    "actual": "1-3",
+    "points": 0
+   },
+   {
+    "match_id": 564793,
+    "home": "Barça",
+    "away": "Real Sociedad",
+    "predicted": "2-2",
+    "actual": "3-0",
+    "points": 0
+   },
+   {
+    "match_id": 564795,
+    "home": "Rayo Vallecano",
+    "away": "Málaga",
+    "predicted": "2-1",
+    "actual": "3-2",
+    "points": 1
+   },
+   {
+    "match_id": 564794,
+    "home": "Celta",
+    "away": "Atleti",
+    "predicted": "1-1",
+    "actual": "0-2",
+    "points": 0
+   },
+   {
+    "match_id": 564789,
+    "home": "Getafe",
+    "away": "Levante",
+    "predicted": "1-2",
+    "actual": "1-0",
+    "points": 0
+   },
+   {
+    "match_id": 564790,
+    "home": "Alavés",
+    "away": "Elche",
+    "predicted": "2-1",
+    "actual": "2-0",
+    "points": 1
+   },
+   {
+    "match_id": 564796,
+    "home": "Deportivo",
+    "away": "Real Madrid",
+    "predicted": "2-2",
+    "actual": "0-3",
+    "points": 0
+   },
+   {
+    "match_id": 565894,
+    "home": "Bayern",
+    "away": "Bremen",
+    "predicted": "3-1",
+    "actual": "2-0",
+    "points": 1
+   },
+   {
+    "match_id": 565895,
+    "home": "Elversberg",
+    "away": "HSV",
+    "predicted": "2-2",
+    "actual": "1-1",
+    "points": 1
+   },
+   {
+    "match_id": 565896,
+    "home": "Leverkusen",
+    "away": "Frankfurt",
+    "predicted": "2-0",
+    "actual": "4-1",
+    "points": 1
+   },
+   {
+    "match_id": 565899,
+    "home": "Mainz",
+    "away": "1. FC Köln",
+    "predicted": "1-1",
+    "actual": "2-2",
+    "points": 1
+   },
+   {
+    "match_id": 565901,
+    "home": "Augsburg",
+    "away": "SC Paderborn",
+    "predicted": "2-1",
+    "actual": "3-2",
+    "points": 1
+   },
+   {
+    "match_id": 565898,
+    "home": "RB Leipzig",
+    "away": "Dortmund",
+    "predicted": "1-2",
+    "actual": "2-0",
+    "points": 0
+   },
+   {
+    "match_id": 565897,
+    "home": "Freiburg",
+    "away": "Stuttgart",
+    "predicted": "0-0",
+    "actual": "2-1",
+    "points": 0
+   },
+   {
+    "match_id": 565900,
+    "home": "Union Berlin",
+    "away": "Hoffenheim",
+    "predicted": "1-2",
+    "actual": "1-5",
+    "points": 1
+   },
+   {
+    "match_id": 565893,
+    "home": "Schalke",
+    "away": "M'gladbach",
+    "predicted": "2-3",
+    "actual": "2-1",
+    "points": 0
+   },
+   {
+    "match_id": 558482,
+    "home": "Frosinone",
+    "away": "Lazio",
+    "predicted": "2-1",
+    "actual": "2-6",
+    "points": 0
+   },
+   {
+    "match_id": 558486,
+    "home": "Lecce",
+    "away": "Inter",
+    "predicted": "1-2",
+    "actual": "1-5",
+    "points": 1
+   },
+   {
+    "match_id": 558480,
+    "home": "Sassuolo",
+    "away": "Parma",
+    "predicted": "1-1",
+    "actual": "4-1",
+    "points": 0
+   },
+   {
+    "match_id": 558479,
+    "home": "Milan",
+    "away": "Como 1907",
+    "predicted": "3-0",
+    "actual": "1-1",
+    "points": 0
+   },
+   {
+    "match_id": 558481,
+    "home": "Roma",
+    "away": "Juventus",
+    "predicted": "2-2",
+    "actual": "0-3",
+    "points": 0
+   },
+   {
+    "match_id": 558484,
+    "home": "Fiorentina",
+    "away": "Bologna",
+    "predicted": "2-0",
+    "actual": "1-3",
+    "points": 0
+   },
+   {
+    "match_id": 558487,
+    "home": "Torino",
+    "away": "Cagliari",
+    "predicted": "1-0",
+    "actual": "1-0",
+    "points": 3
+   },
+   {
+    "match_id": 558488,
+    "home": "Venezia FC",
+    "away": "Monza",
+    "predicted": "1-2",
+    "actual": "1-2",
+    "points": 3
+   },
+   {
+    "match_id": 558485,
+    "home": "Genoa",
+    "away": "Udinese",
+    "predicted": "0-0",
+    "actual": "0-2",
+    "points": 0
+   },
+   {
+    "match_id": 558483,
+    "home": "Atalanta",
+    "away": "Napoli",
+    "predicted": "1-2",
+    "actual": "2-2",
+    "points": 0
+   }
+  ],
+  "submitted": true
+ },
+ "coolhead": {
+  "points": 17,
+  "detail": [
+   {
+    "match_id": 560695,
+    "home": "Brentford",
+    "away": "Newcastle",
+    "predicted": "1-1",
+    "actual": "1-4",
+    "points": 0
+   },
+   {
+    "match_id": 560692,
+    "home": "Leeds United",
+    "away": "Fulham",
+    "predicted": "1-1",
+    "actual": "3-0",
+    "points": 0
+   },
+   {
+    "match_id": 560696,
+    "home": "Man City",
+    "away": "Hull City",
+    "predicted": "2-0",
+    "actual": "2-1",
+    "points": 1
+   },
+   {
+    "match_id": 560698,
+    "home": "Bournemouth",
+    "away": "Coventry City",
+    "predicted": "1-0",
+    "actual": "1-1",
+    "points": 0
+   },
+   {
+    "match_id": 560700,
+    "home": "Liverpool",
+    "away": "Tottenham",
+    "predicted": "2-1",
+    "actual": "2-1",
+    "points": 3
+   },
+   {
+    "match_id": 560693,
+    "home": "Brighton Hove",
+    "away": "Ipswich Town",
+    "predicted": "1-0",
+    "actual": "4-0",
+    "points": 1
+   },
+   {
+    "match_id": 560694,
+    "home": "Nottingham",
+    "away": "Everton",
+    "predicted": "1-1",
+    "actual": "2-1",
+    "points": 0
+   },
+   {
+    "match_id": 560697,
+    "home": "Sunderland",
+    "away": "Crystal Palace",
+    "predicted": "0-1",
+    "actual": "2-2",
+    "points": 0
+   },
+   {
+    "match_id": 560699,
+    "home": "Arsenal",
+    "away": "Man United",
+    "predicted": "2-2",
+    "actual": "3-2",
+    "points": 0
+   },
+   {
+    "match_id": 564797,
+    "home": "Sevilla FC",
+    "away": "Santander",
+    "predicted": "1-1",
+    "actual": "4-0",
+    "points": 0
+   },
+   {
+    "match_id": 564791,
+    "home": "Valencia",
+    "away": "Espanyol",
+    "predicted": "1-0",
+    "actual": "0-2",
+    "points": 0
+   },
+   {
+    "match_id": 564792,
+    "home": "Osasuna",
+    "away": "Villarreal",
+    "predicted": "0-0",
+    "actual": "1-3",
+    "points": 0
+   },
+   {
+    "match_id": 564793,
+    "home": "Barça",
+    "away": "Real Sociedad",
+    "predicted": "1-1",
+    "actual": "3-0",
+    "points": 0
+   },
+   {
+    "match_id": 564795,
+    "home": "Rayo Vallecano",
+    "away": "Málaga",
+    "predicted": "1-1",
+    "actual": "3-2",
+    "points": 0
+   },
+   {
+    "match_id": 564794,
+    "home": "Celta",
+    "away": "Atleti",
+    "predicted": "1-0",
+    "actual": "0-2",
+    "points": 0
+   },
+   {
+    "match_id": 564789,
+    "home": "Getafe",
+    "away": "Levante",
+    "predicted": "0-0",
+    "actual": "1-0",
+    "points": 0
+   },
+   {
+    "match_id": 564790,
+    "home": "Alavés",
+    "away": "Elche",
+    "predicted": "1-1",
+    "actual": "2-0",
+    "points": 0
+   },
+   {
+    "match_id": 564796,
+    "home": "Deportivo",
+    "away": "Real Madrid",
+    "predicted": "0-1",
+    "actual": "0-3",
+    "points": 1
+   },
+   {
+    "match_id": 565894,
+    "home": "Bayern",
+    "away": "Bremen",
+    "predicted": "1-1",
+    "actual": "2-0",
+    "points": 0
+   },
+   {
+    "match_id": 565895,
+    "home": "Elversberg",
+    "away": "HSV",
+    "predicted": "0-0",
+    "actual": "1-1",
+    "points": 1
+   },
+   {
+    "match_id": 565896,
+    "home": "Leverkusen",
+    "away": "Frankfurt",
+    "predicted": "1-0",
+    "actual": "4-1",
+    "points": 1
+   },
+   {
+    "match_id": 565899,
+    "home": "Mainz",
+    "away": "1. FC Köln",
+    "predicted": "1-1",
+    "actual": "2-2",
+    "points": 1
+   },
+   {
+    "match_id": 565901,
+    "home": "Augsburg",
+    "away": "SC Paderborn",
+    "predicted": "0-1",
+    "actual": "3-2",
+    "points": 0
+   },
+   {
+    "match_id": 565898,
+    "home": "RB Leipzig",
+    "away": "Dortmund",
+    "predicted": "1-1",
+    "actual": "2-0",
+    "points": 0
+   },
+   {
+    "match_id": 565897,
+    "home": "Freiburg",
+    "away": "Stuttgart",
+    "predicted": "0-0",
+    "actual": "2-1",
+    "points": 0
+   },
+   {
+    "match_id": 565900,
+    "home": "Union Berlin",
+    "away": "Hoffenheim",
+    "predicted": "1-0",
+    "actual": "1-5",
+    "points": 0
+   },
+   {
+    "match_id": 565893,
+    "home": "Schalke",
+    "away": "M'gladbach",
+    "predicted": "1-1",
+    "actual": "2-1",
+    "points": 0
+   },
+   {
+    "match_id": 558482,
+    "home": "Frosinone",
+    "away": "Lazio",
+    "predicted": "0-1",
+    "actual": "2-6",
+    "points": 1
+   },
+   {
+    "match_id": 558486,
+    "home": "Lecce",
+    "away": "Inter",
+    "predicted": "0-2",
+    "actual": "1-5",
+    "points": 1
+   },
+   {
+    "match_id": 558480,
+    "home": "Sassuolo",
+    "away": "Parma",
+    "predicted": "1-1",
+    "actual": "4-1",
+    "points": 0
+   },
+   {
+    "match_id": 558479,
+    "home": "Milan",
+    "away": "Como 1907",
+    "predicted": "1-0",
+    "actual": "1-1",
+    "points": 0
+   },
+   {
+    "match_id": 558481,
+    "home": "Roma",
+    "away": "Juventus",
+    "predicted": "1-1",
+    "actual": "0-3",
+    "points": 0
+   },
+   {
+    "match_id": 558484,
+    "home": "Fiorentina",
+    "away": "Bologna",
+    "predicted": "1-1",
+    "actual": "1-3",
+    "points": 0
+   },
+   {
+    "match_id": 558487,
+    "home": "Torino",
+    "away": "Cagliari",
+    "predicted": "1-0",
+    "actual": "1-0",
+    "points": 3
+   },
+   {
+    "match_id": 558488,
+    "home": "Venezia FC",
+    "away": "Monza",
+    "predicted": "0-1",
+    "actual": "1-2",
+    "points": 1
+   },
+   {
+    "match_id": 558485,
+    "home": "Genoa",
+    "away": "Udinese",
+    "predicted": "0-1",
+    "actual": "0-2",
+    "points": 1
+   },
+   {
+    "match_id": 558483,
+    "home": "Atalanta",
+    "away": "Napoli",
+    "predicted": "1-1",
+    "actual": "2-2",
+    "points": 1
+   }
+  ],
+  "submitted": true
+ }
+}
