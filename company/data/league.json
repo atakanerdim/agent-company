@@ -3,26 +3,26 @@
   "domestic": {
    "personas": {
     "statistician": {
-     "points": 259,
-     "exact": 38,
-     "outcome": 145,
-     "weeks": 9
+     "points": 30,
+     "exact": 5,
+     "outcome": 15,
+     "weeks": 1
     },
     "romantic": {
-     "points": 222,
-     "exact": 30,
-     "outcome": 132,
-     "weeks": 9
+     "points": 21,
+     "exact": 2,
+     "outcome": 15,
+     "weeks": 1
     },
     "coolhead": {
-     "points": 246,
-     "exact": 41,
-     "outcome": 123,
-     "weeks": 9
+     "points": 17,
+     "exact": 2,
+     "outcome": 11,
+     "weeks": 1
     }
    },
-   "first_week": "2026-W34",
-   "last_week": "2026-W45"
+   "first_week": "2026-W51",
+   "last_week": "2026-W51"
   },
   "europe": {
    "personas": {
