@@ -139,8 +139,8 @@ jobs:
           GH_MODELS_TOKEN: ${{ secrets.GH_MODELS_TOKEN || secrets.GITHUB_TOKEN }}
           GH_TOKEN: ${{ secrets.AJAN_PAT }}
         run: |
-          NUM=$(gh pr list --state open --draft --json number,headRefName \
-                --jq '[.[]|select(.headRefName|startswith("shift/designer"))][0].number' || true)
+          NUM=$(gh pr list --state open --draft --json number,headRefName,isCrossRepository \
+                --jq '[.[]|select((.headRefName|startswith("shift/designer")) and (.isCrossRepository|not))][0].number' || true)
           [ -z "$NUM" ] || [ "$NUM" = "null" ] && { echo "no open design draft"; exit 0; }
           mkdir -p out
           gh pr diff "$NUM" > out/diff.txt || exit 0
@@ -159,12 +159,16 @@ jobs:
           GH_MODELS_TOKEN: ${{ secrets.GH_MODELS_TOKEN || secrets.GITHUB_TOKEN }}
           GH_TOKEN: ${{ secrets.AJAN_PAT }}
         run: |
-          NUM=$(gh pr list --state open --draft --json number,headRefName \
-                --jq '[.[]|select(.headRefName|startswith("shift/designer"))][0].number' || true)
+          NUM=$(gh pr list --state open --draft --json number,headRefName,isCrossRepository \
+                --jq '[.[]|select((.headRefName|startswith("shift/designer")) and (.isCrossRepository|not))][0].number' || true)
           [ -z "$NUM" ] || [ "$NUM" = "null" ] && { echo "no draft to revise"; exit 0; }
           BRANCH=$(gh pr view "$NUM" --json headRefName --jq .headRefName)
           mkdir -p out
-          gh pr view "$NUM" --json comments --jq '[.comments[].body]|join("\n---\n")' > out/comments.txt || true
+          # Feedback counts only when the company's own account wrote it. Anyone can
+          # comment on a public pull request, and what is read here is handed to an
+          # agent that may rewrite the site.
+          gh pr view "$NUM" --json comments \
+            --jq '[.comments[]|select(.authorAssociation=="OWNER" or .authorAssociation=="MEMBER" or .authorAssociation=="COLLABORATOR")|.body]|join("\n---\n")' > out/comments.txt || true
           git fetch origin "$BRANCH" && git checkout "$BRANCH"
           # Revising the draft and letting it out of draft are two different things.
           # They used to be one line apart behind the same `|| exit 0`, so a single
