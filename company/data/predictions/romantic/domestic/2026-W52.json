@@ -1,0 +1,72 @@
+[
+ {
+  "match_id": 560702,
+  "home": "Aston Villa",
+  "away": "Leeds United",
+  "score": "2-2",
+  "reasoning": "Aston Villa's late surge meets Leeds' resilient heart, sealing a thrilling 2-2 stalemate."
+ },
+ {
+  "match_id": 560705,
+  "home": "Everton",
+  "away": "Sunderland",
+  "score": "1-2",
+  "reasoning": "Sunderland's underdog fire ignites, stealing a 2-1 victory from Everton's home turf."
+ },
+ {
+  "match_id": 560708,
+  "home": "Fulham",
+  "away": "Brighton Hove",
+  "score": "1-0",
+  "reasoning": "Fulham's faithful fans inspire a narrow 1-0 triumph over Brighton's bright ambitions."
+ },
+ {
+  "match_id": 560709,
+  "home": "Tottenham",
+  "away": "Bournemouth",
+  "score": "3-1",
+  "reasoning": "Tottenham's attacking flair dances under Friday lights, delivering a 3-1 showcase."
+ },
+ {
+  "match_id": 560711,
+  "home": "Ipswich Town",
+  "away": "Brentford",
+  "score": "0-2",
+  "reasoning": "Brentford's daring youngsters chase dreams, clinching a 2-0 away surprise at Ipswich."
+ },
+ {
+  "match_id": 560710,
+  "home": "Hull City",
+  "away": "Liverpool",
+  "score": "0-4",
+  "reasoning": "Liverpool's tide rolls in unstoppable, flooding Hull City with a 4-0 roar."
+ },
+ {
+  "match_id": 560707,
+  "home": "Newcastle",
+  "away": "Man City",
+  "score": "1-3",
+  "reasoning": "Man City's relentless march overpowers Newcastle, ending in a 3-1 saga."
+ },
+ {
+  "match_id": 560706,
+  "home": "Coventry City",
+  "away": "Chelsea",
+  "score": "0-2",
+  "reasoning": "Chelsea's polished precision glides past Coventry, a clean 2-0 statement."
+ },
+ {
+  "match_id": 560703,
+  "home": "Man United",
+  "away": "Nottingham",
+  "score": "2-0",
+  "reasoning": "Manchester United's storied legacy writes another chapter, a solid 2-0 at home."
+ },
+ {
+  "match_id": 560704,
+  "home": "Crystal Palace",
+  "away": "Arsenal",
+  "score": "1-2",
+  "reasoning": "Arsenal's youthful vigor pierces Palace's resolve, earning a 2-1 victory."
+ }
+]
