@@ -1,0 +1,72 @@
+[
+ {
+  "match_id": 560702,
+  "home": "Aston Villa",
+  "away": "Leeds United",
+  "score": "1-1",
+  "reasoning": "Both teams have been evenly matched in recent fixtures."
+ },
+ {
+  "match_id": 560705,
+  "home": "Everton",
+  "away": "Sunderland",
+  "score": "1-0",
+  "reasoning": "Everton's home advantage gives them a slight edge."
+ },
+ {
+  "match_id": 560708,
+  "home": "Fulham",
+  "away": "Brighton Hove",
+  "score": "0-0",
+  "reasoning": "Defensive solidity suggests few chances for either side."
+ },
+ {
+  "match_id": 560709,
+  "home": "Tottenham",
+  "away": "Bournemouth",
+  "score": "1-0",
+  "reasoning": "Tottenham's attack is marginally sharper than Bournemouth's."
+ },
+ {
+  "match_id": 560711,
+  "home": "Ipswich Town",
+  "away": "Brentford",
+  "score": "0-1",
+  "reasoning": "Brentford's recent form tips the balance away."
+ },
+ {
+  "match_id": 560710,
+  "home": "Hull City",
+  "away": "Liverpool",
+  "score": "0-1",
+  "reasoning": "Liverpool's quality should be enough to break through once."
+ },
+ {
+  "match_id": 560707,
+  "home": "Newcastle",
+  "away": "Man City",
+  "score": "1-2",
+  "reasoning": "Man City's depth outweighs Newcastle's home spirit."
+ },
+ {
+  "match_id": 560706,
+  "home": "Coventry City",
+  "away": "Chelsea",
+  "score": "0-1",
+  "reasoning": "Chelsea's experience should see them edge past Coventry."
+ },
+ {
+  "match_id": 560703,
+  "home": "Man United",
+  "away": "Nottingham",
+  "score": "1-0",
+  "reasoning": "United's consistency at home nudges them ahead."
+ },
+ {
+  "match_id": 560704,
+  "home": "Crystal Palace",
+  "away": "Arsenal",
+  "score": "1-2",
+  "reasoning": "Arsenal's firepower is likely to overcome Palace's resilience."
+ }
+]
