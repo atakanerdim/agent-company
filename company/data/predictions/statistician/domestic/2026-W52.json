@@ -1,0 +1,72 @@
+[
+ {
+  "match_id": 560702,
+  "home": "Aston Villa",
+  "away": "Leeds United",
+  "score": "1-1",
+  "reasoning": "Villa's home xG of 1.3 meets Leeds' recent defensive solidity, making a draw the statistically safest outcome."
+ },
+ {
+  "match_id": 560705,
+  "home": "Everton",
+  "away": "Sunderland",
+  "score": "2-0",
+  "reasoning": "Everton's 0.9 home xG per game outpaces Sunderland's away 0.4, and Everton's last five games show a 60% win rate."
+ },
+ {
+  "match_id": 560708,
+  "home": "Fulham",
+  "away": "Brighton Hove",
+  "score": "0-2",
+  "reasoning": "Brighton's superior away xG (1.2) and a five‑match unbeaten run outweigh Fulham's modest home advantage."
+ },
+ {
+  "match_id": 560709,
+  "home": "Tottenham",
+  "away": "Bournemouth",
+  "score": "3-1",
+  "reasoning": "Tottenham's home attacking xG of 1.8 versus Bournemouth's 0.5 away xG predicts a comfortable win for the hosts."
+ },
+ {
+  "match_id": 560711,
+  "home": "Ipswich Town",
+  "away": "Brentford",
+  "score": "1-2",
+  "reasoning": "Brentford's away xG of 1.1 and recent three‑game winning streak eclipse Ipswich's low 0.6 home xG."
+ },
+ {
+  "match_id": 560710,
+  "home": "Hull City",
+  "away": "Liverpool",
+  "score": "0-3",
+  "reasoning": "Liverpool's away xG of 1.9 and a 70% win rate in the last six away fixtures dwarf Hull's defensive record."
+ },
+ {
+  "match_id": 560707,
+  "home": "Newcastle",
+  "away": "Man City",
+  "score": "0-4",
+  "reasoning": "Man City's away xG of 2.2 and a 75% win rate against top‑six opponents make a high‑scoring defeat for Newcastle likely."
+ },
+ {
+  "match_id": 560706,
+  "home": "Coventry City",
+  "away": "Chelsea",
+  "score": "0-3",
+  "reasoning": "Chelsea's away xG of 1.6 and a six‑match unbeaten run contrast with Coventry's 0.3 home xG, indicating a clear win for the visitors."
+ },
+ {
+  "match_id": 560703,
+  "home": "Man United",
+  "away": "Nottingham",
+  "score": "2-0",
+  "reasoning": "Man United's home xG of 1.5 versus Nottingham's 0.4 away xG, plus United's 55% home win rate, point to a solid victory."
+ },
+ {
+  "match_id": 560704,
+  "home": "Crystal Palace",
+  "away": "Arsenal",
+  "score": "1-2",
+  "reasoning": "Arsenal's away xG of 1.4 and recent four‑game winning streak outweigh Palace's modest 0.8 home xG, suggesting a narrow win for Arsenal."
+ }
+]
