@@ -172,10 +172,15 @@ async function reviews(){
      goes through one account, so the signature is the only thing separating a
      review by the Critic from a note somebody left while closing a stale branch —
      and an unsigned note rendered here would read as if a colleague had said it. */
+  /* The signature alone is not enough: anyone can comment on a public repository
+     and sign with a colleague's name. Only comments written by the company's own
+     account are shown. */
+  const own=new Set(["OWNER","MEMBER","COLLABORATOR"]);
   const threads=new Map();
   for(const c of comments){
     const number=Number(String(c.issue_url||"").split("/").pop());
     if(!number||!c.body) continue;
+    if(!own.has(c.author_association)) continue;
     const who=attribute(c.body,people);
     if(!who) continue;
     if(!threads.has(number)) threads.set(number,[]);
