@@ -5,3 +5,7 @@
 - Added verification task to sprint backlog for 2026-10-28 to ensure coffee machine equipment check is completed before sprint start.
 - [2026-11-04] Verified coffee machine equipment check completed; Kiran Menon confirmed resolution.
 - [2026-11-05] Process improvement: added a recurring equipment verification step to sprint planning, with Kiran Menon designated as default owner for coffee machine checks pending any reassignment.
+- [2026-12-08] Coffee machine verification completed; Marco Ruiz confirmed resolution (sprint week 17).
+- [2026-12-15] Coffee machine verification completed; Marco Ruiz confirmed resolution (sprint week 18).
+- [2026-12-22] Coffee machine verification completed; Marco Ruiz confirmed resolution (sprint week 19).
+- Ongoing: equipment verification step remains in sprint planning; default owner remains Kiran Menon unless reassigned per sprint lead.
