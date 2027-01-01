@@ -38,3 +38,5 @@
 - [2026-12-18] 2026-12-18 flagged continued overconfidence, missing null checks, scale inconsistency, and duplicate match IDs in Sofia and Elias 2026‑W51 predictions; recommended caps, null guard, scale normalisation, and ID uniqueness check.
 
 - [2026-12-25] 2026-12-25 flagged duplicate match IDs and persistent overconfidence in Sofia and Elias predictions for W52.
+
+- [2027-01-01] 2026-W53 predictions still overconfident, missing null checks, duplicate IDs, and inconsistent scoring scales.
