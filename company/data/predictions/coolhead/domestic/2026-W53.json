@@ -1,0 +1,268 @@
+[
+ {
+  "match_id": 560724,
+  "home": "Leeds United",
+  "away": "Everton",
+  "score": "1-1",
+  "reasoning": "Both clubs are evenly matched and likely to share points."
+ },
+ {
+  "match_id": 560730,
+  "home": "Brighton Hove",
+  "away": "Man United",
+  "score": "0-1",
+  "reasoning": "United's edge should be enough for a narrow win."
+ },
+ {
+  "match_id": 560723,
+  "home": "Brentford",
+  "away": "Crystal Palace",
+  "score": "1-1",
+  "reasoning": "A balanced contest that should end level."
+ },
+ {
+  "match_id": 560725,
+  "home": "Arsenal",
+  "away": "Ipswich Town",
+  "score": "1-0",
+  "reasoning": "Arsenal's slight superiority should yield a single goal."
+ },
+ {
+  "match_id": 560726,
+  "home": "Sunderland",
+  "away": "Hull City",
+  "score": "0-0",
+  "reasoning": "Both sides lack firepower, making a goalless draw plausible."
+ },
+ {
+  "match_id": 560727,
+  "home": "Liverpool",
+  "away": "Coventry City",
+  "score": "1-0",
+  "reasoning": "Liverpool can edge a win without flooding the net."
+ },
+ {
+  "match_id": 560729,
+  "home": "Nottingham",
+  "away": "Fulham",
+  "score": "1-1",
+  "reasoning": "Neither side is likely to dominate, leading to a draw."
+ },
+ {
+  "match_id": 560722,
+  "home": "Bournemouth",
+  "away": "Aston Villa",
+  "score": "1-1",
+  "reasoning": "A tightly contested game with both teams scoring once."
+ },
+ {
+  "match_id": 560728,
+  "home": "Chelsea",
+  "away": "Newcastle",
+  "score": "1-0",
+  "reasoning": "Chelsea should scrape a narrow victory."
+ },
+ {
+  "match_id": 560731,
+  "home": "Man City",
+  "away": "Tottenham",
+  "score": "1-1",
+  "reasoning": "Even top‑flight opponents often settle for a shared point."
+ },
+ {
+  "match_id": 564807,
+  "home": "Rayo Vallecano",
+  "away": "Atleti",
+  "score": "0-0",
+  "reasoning": "Both sides are evenly matched and likely to prioritize defence."
+ },
+ {
+  "match_id": 564800,
+  "home": "Levante",
+  "away": "Valencia",
+  "score": "1-1",
+  "reasoning": "A modest opening could be balanced out by a late equaliser."
+ },
+ {
+  "match_id": 564799,
+  "home": "Real Sociedad",
+  "away": "Osasuna",
+  "score": "1-0",
+  "reasoning": "Home advantage may tip the scales by a single goal."
+ },
+ {
+  "match_id": 564805,
+  "home": "Espanyol",
+  "away": "Barça",
+  "score": "0-1",
+  "reasoning": "Barça's quality should be enough for a narrow win."
+ },
+ {
+  "match_id": 564806,
+  "home": "Villarreal",
+  "away": "Sevilla FC",
+  "score": "1-1",
+  "reasoning": "Both teams have similar recent form, leading to a shared point."
+ },
+ {
+  "match_id": 564798,
+  "home": "Real Madrid",
+  "away": "Getafe",
+  "score": "1-0",
+  "reasoning": "Real Madrid will likely edge out Getabe by a solitary goal."
+ },
+ {
+  "match_id": 564801,
+  "home": "Santander",
+  "away": "Athletic",
+  "score": "1-1",
+  "reasoning": "A balanced encounter could see each side netting once."
+ },
+ {
+  "match_id": 564802,
+  "home": "Málaga",
+  "away": "Elche",
+  "score": "0-0",
+  "reasoning": "Defensive caution may keep the scoreline blank."
+ },
+ {
+  "match_id": 564804,
+  "home": "Celta",
+  "away": "Deportivo",
+  "score": "1-1",
+  "reasoning": "Both squads are inclined toward low‑scoring draws."
+ },
+ {
+  "match_id": 558473,
+  "home": "Cagliari",
+  "away": "Genoa",
+  "score": "1-1",
+  "reasoning": "Both teams have struggled to convert chances recently."
+ },
+ {
+  "match_id": 558474,
+  "home": "Torino",
+  "away": "Venezia FC",
+  "score": "1-0",
+  "reasoning": "Torino's home form has been marginally better than Venezia's away record."
+ },
+ {
+  "match_id": 558478,
+  "home": "Fiorentina",
+  "away": "Lazio",
+  "score": "0-0",
+  "reasoning": "Defensive discipline is likely to dominate this encounter."
+ },
+ {
+  "match_id": 558471,
+  "home": "Roma",
+  "away": "Frosinone",
+  "score": "1-0",
+  "reasoning": "Roma should edge it at home while keeping the game low‑scoring."
+ },
+ {
+  "match_id": 558475,
+  "home": "Monza",
+  "away": "Milan",
+  "score": "0-1",
+  "reasoning": "Milan's experience may be enough for a narrow win away."
+ },
+ {
+  "match_id": 558476,
+  "home": "Inter",
+  "away": "Sassuolo",
+  "score": "1-0",
+  "reasoning": "Inter can secure a slim victory without opening the floodgates."
+ },
+ {
+  "match_id": 558469,
+  "home": "Udinese",
+  "away": "Atalanta",
+  "score": "0-1",
+  "reasoning": "Atalanta's attack is likely to find a single breakthrough."
+ },
+ {
+  "match_id": 558470,
+  "home": "Como 1907",
+  "away": "Lecce",
+  "score": "1-1",
+  "reasoning": "Both sides are evenly matched and prone to conceding late."
+ },
+ {
+  "match_id": 558472,
+  "home": "Parma",
+  "away": "Napoli",
+  "score": "0-1",
+  "reasoning": "Napoli should take the win with minimal risk."
+ },
+ {
+  "match_id": 558477,
+  "home": "Bologna",
+  "away": "Juventus",
+  "score": "0-1",
+  "reasoning": "Juventus' quality can translate into a tight away success."
+ },
+ {
+  "match_id": 559587,
+  "home": "Brest",
+  "away": "Marseille",
+  "score": "1-1",
+  "reasoning": "Both teams have shown similar defensive solidity, making a draw likely."
+ },
+ {
+  "match_id": 559588,
+  "home": "Troyes",
+  "away": "Stade Rennais",
+  "score": "0-1",
+  "reasoning": "Rennais have edged recent encounters, and a narrow away win is plausible."
+ },
+ {
+  "match_id": 559589,
+  "home": "Toulouse",
+  "away": "Angers SCO",
+  "score": "1-1",
+  "reasoning": "Mid‑table teams often trade blows, pointing to a level scoreline."
+ },
+ {
+  "match_id": 559590,
+  "home": "Monaco",
+  "away": "Nice",
+  "score": "1-0",
+  "reasoning": "Monaco's home edge should be enough for a single goal margin."
+ },
+ {
+  "match_id": 559592,
+  "home": "Lorient",
+  "away": "Auxerre",
+  "score": "0-0",
+  "reasoning": "Both sides have struggled to convert chances, favouring a goalless draw."
+ },
+ {
+  "match_id": 559586,
+  "home": "Le Mans",
+  "away": "Olympique Lyon",
+  "score": "0-2",
+  "reasoning": "Lyon's attacking depth should translate into a clear but modest win."
+ },
+ {
+  "match_id": 559591,
+  "home": "Paris FC",
+  "away": "Le Havre",
+  "score": "1-1",
+  "reasoning": "Paris FC and Le Havre are evenly matched, suggesting a shared point."
+ },
+ {
+  "match_id": 559593,
+  "home": "Lille",
+  "away": "Strasbourg",
+  "score": "1-0",
+  "reasoning": "Lille's slight edge at home should be enough for a solitary goal."
+ },
+ {
+  "match_id": 559585,
+  "home": "RC Lens",
+  "away": "PSG",
+  "score": "0-2",
+  "reasoning": "PSG's quality can break through Lens, yet expect a tight result."
+ }
+]
